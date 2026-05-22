@@ -1,0 +1,6 @@
+{
+  "name": "AuraMax",
+  "description": "Elite Facial Aesthetics, Grooming, Fitness, and Style Consultant with automated biometrics tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
